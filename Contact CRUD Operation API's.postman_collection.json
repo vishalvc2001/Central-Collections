@@ -1,0 +1,148 @@
+{
+	"info": {
+		"_postman_id": "aaedf583-c5a9-4ad2-89f9-b03d42db6957",
+		"name": "Contact CRUD Operation API's",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "17211111",
+		"_collection_link": "https://universal-flare-971430.postman.co/workspace/c79761e4-95c6-4179-9c92-9b71f18fd4f4/collection/17211111-aaedf583-c5a9-4ad2-89f9-b03d42db6957?action=share&source=collection_link&creator=17211111"
+	},
+	"item": [
+		{
+			"name": "Fetch Contact Details",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7InVzZXJuYW1lIjoiVmlzaGFsIiwiZW1haWwiOiJ2aXNoYWxjaHVtYmFsa2FyMjAwMUBnbWFpbC5jb20iLCJpZCI6IjY4YTVhNmEwZTYxOTQyZTQxYzFhNjZiMiJ9LCJpYXQiOjE3NTU2ODY4NjcsImV4cCI6MTc1NTY4Nzc2N30.HXZiUa9bCFzUCbJKxaupCrbdV5k5ZKRyg1nvVXkjohg"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"username\": \"Vishal\",\n    \"email\": \"vishalchumbalkar2001@gmail.com\",\n    \"password\": \"Password@123\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:3000/api/contacts/"
+			},
+			"response": []
+		},
+		{
+			"name": "Add Conatct",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7InVzZXJuYW1lIjoiVmlzaGFsIiwiZW1haWwiOiJ2aXNoYWxjaHVtYmFsa2FyMjAwMUBnbWFpbC5jb20iLCJpZCI6IjY4YTVhNmEwZTYxOTQyZTQxYzFhNjZiMiJ9LCJpYXQiOjE3NTU2ODc5MDEsImV4cCI6MTc1NTY4ODgwMX0.N7xwhKUKS1RxLmGmxixQWr_xQlNmFFrJVc1zzPqDCFM"
+					}
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"name\": \"chaitanya\", \r\n  \"email\": \"chaittest@gmail.com\", \r\n  \"phone\": \"+91 8393732345\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:3000/api/contacts/"
+			},
+			"response": []
+		},
+		{
+			"name": "Fetch Specified User",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7InVzZXJuYW1lIjoiVmlzaGFsIiwiZW1haWwiOiJ2aXNoYWxjaHVtYmFsa2FyMjAwMUBnbWFpbC5jb20iLCJpZCI6IjY4YTVhNmEwZTYxOTQyZTQxYzFhNjZiMiJ9LCJpYXQiOjE3NTU2ODc5MDEsImV4cCI6MTc1NTY4ODgwMX0.N7xwhKUKS1RxLmGmxixQWr_xQlNmFFrJVc1zzPqDCFM"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7InVzZXJuYW1lIjoiVmlzaGFsIiwiZW1haWwiOiJ2aXNoYWxjaHVtYmFsa2FyMjAwMUBnbWFpbC5jb20iLCJpZCI6IjY4YTVhNmEwZTYxOTQyZTQxYzFhNjZiMiJ9LCJpYXQiOjE3NTU2ODc5MDEsImV4cCI6MTc1NTY4ODgwMX0.N7xwhKUKS1RxLmGmxixQWr_xQlNmFFrJVc1zzPqDCFM"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:3000/api/contacts/68a5aca6c24a60e15fa9666d"
+			},
+			"response": []
+		},
+		{
+			"name": "Update Contact Data",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7InVzZXJuYW1lIjoiVmlzaGFsIiwiZW1haWwiOiJ2aXNoYWxjaHVtYmFsa2FyMjAwMUBnbWFpbC5jb20iLCJpZCI6IjY4YTVhNmEwZTYxOTQyZTQxYzFhNjZiMiJ9LCJpYXQiOjE3NTU2ODc5MDEsImV4cCI6MTc1NTY4ODgwMX0.N7xwhKUKS1RxLmGmxixQWr_xQlNmFFrJVc1zzPqDCFM"
+					}
+				],
+				"url": "http://localhost:3000/api/contacts/68a5aca6c24a60e15fa9666d"
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7InVzZXJuYW1lIjoiVmlzaGFsIiwiZW1haWwiOiJ2aXNoYWxjaHVtYmFsa2FyMjAwMUBnbWFpbC5jb20iLCJpZCI6IjY4YTVhNmEwZTYxOTQyZTQxYzFhNjZiMiJ9LCJpYXQiOjE3NTU2ODc5MDEsImV4cCI6MTc1NTY4ODgwMX0.N7xwhKUKS1RxLmGmxixQWr_xQlNmFFrJVc1zzPqDCFM"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:3000/api/contacts/68a5aca6c24a60e15fa9666d"
+			},
+			"response": []
+		}
+	]
+}
